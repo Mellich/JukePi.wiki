@@ -1,5 +1,5 @@
 # Client  
-The Client is the Graphical User Interface of the Project. The Client is seperated in four different Types:
+The Client is the Graphical User Interface of the Project. The Client is seperated in three different Types:
 * Standard Desktop Client
 * Android Client
 * Admin Client
