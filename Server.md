@@ -20,6 +20,7 @@ To start the server simply execute the .jar file via the console using the comma
 * `-gaplistPW=new-password`: this command will change the password for gaplist/admin permissions to `new-password`
 * `-debugPW=new-password`: this command will change the password for debug permissions to `new-password`
 * `-playbackPW=new-password`: this command will change the password for playback permissions to `new-password`
+
 If these arguments are not added to the server on first start up, the server will use the default values for the passwords. For more info, see the chapter [[Configure the Server]].
 
 ## How to use the Server  
