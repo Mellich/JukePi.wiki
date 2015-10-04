@@ -19,9 +19,10 @@ When Starting the Client, the User will face the Login-Screen:
 ![Login-Screen](https://github.com/Mellich/JukePi/blob/unstable/Wiki/Images/Login.png)  
 Here, the User can enter an IP and a Port to join a Server. When creating a new Server, the current entered Port is used for the Server. The four buttons on the Screen have different usages:  
 * Connect  
-  Connects to the given Server Information as an Admin-Client. See [Admin-Client](###Admin-Client) for further 
+  Connects to the given Server Information as an Admin-Client. See [Admin-Client](#Admin) for further 
   Information.
 
+<a name="Admin"/>
 ### Admin-Client
 
 ### Created by
