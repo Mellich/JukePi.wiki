@@ -13,5 +13,16 @@ The Android Client is a Standard Desktop Client for Android-Phones. This Client 
 ## Admin Client  
 The Admin Client is the Client with all Permissions. In Addition to the Functions of the Standard Client, he can edit the Gaplist, change it to another saved one, create new Lists and can also change the playback status of the Server. The Count of Admin Clients is restricted by the Server, also, in future versions of the Project, the Admin has to enter a password, to be able to connect as such.
 
+## Structure of the Client
+### Login
+When Starting the Client, the User will face the Login-Screen:  
+![Login-Screen](https://github.com/Mellich/JukePi/blob/unstable/Wiki/Images/Login.png)  
+Here, the User can enter an IP and a Port to join a Server. When creating a new Server, the current entered Port is used for the Server. The four buttons on the Screen have different usages:  
+* Connect  
+  Connects to the given Server Information as an Admin-Client. See [[Admin-Client|Admin-Client]] for further 
+  Information.
+
+### Admin-Client
+
 ### Created by
 The Clients were coded by [Haeldeus](https://github.com/Haeldeus)
