@@ -22,7 +22,6 @@ Here, the User can enter an IP and a Port to join a Server. When creating a new 
   Connects to the given Server Information as an Admin-Client. See [Admin-Client](#Admin) for further 
   Information.
 
-<a name="Admin"/>
 ### Admin-Client
 
 ### Created by
