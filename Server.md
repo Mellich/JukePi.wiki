@@ -14,7 +14,6 @@ To be functionable, the User has to have a version of [youtube-dl](https://rg3.g
 ###Start via Client UI 
 To start a Server, the User has to start the Client and then Click on "Create own Server". The server will update youtube-dl if necessary and start up. The server can be controlled using the Client.
 
-<a name="console-prompt"/>
 ###Start via Console Prompt
 To start the server simply execute the .jar file via the console using the command `java -jar name-of-the-jar.jar`. To configure the server on start up, some arguments can be added to the command:
 * `-playerPW=new-password`: this command will change the password for player permissions to `new-password`
@@ -27,11 +26,10 @@ The given arguments will be saved in the `jukepi.ini` file and used on the next 
 ## How to use the Server  
 When starting the Server for the first time on the Device, it will create a new, empty Gaplist called "gaplist.jb". After starting the Server, the Clients can connect to it, using the IP of the Device and the Port of the Server. After connecting, Tracks can be added to either List, Wishlist and Gaplist (depends on Permissions of the Client adding the Track). When an Admin calls to save the Gaplist, the Gaplist will be saved in its belonging File on the Device.
 
-<a name="configure"/>
-##Configure the Server
+## Configure the Server
 The server behavior can be configured through the `jukepi.ini` file, that is created after the first startup of the server. If the file is not created, yet you can create it on your own in the execution directory of the server. Some configurations can be done through the command line prompt on start up. For more information see the chapter [Start via Console Prompt](#console-prompt).
 
-###Structure of the .ini file
+### Structure of the .ini file
 The file consists of multiple entries in the form of `KEY = value` and every entry starts in a new line. A possible .ini file could be:
 > PLAYBACKPW = playback  
 STARTUPGAPLIST = house.jb  
